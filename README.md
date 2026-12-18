@@ -1,5 +1,9 @@
 # SaaS Budget vs. Actual Analysis
 
+## Power BI Dashboard
+
+![Power BI Dashboard](dashboard-preview.png)
+
 **Tools:** Excel, SQL Server, Power BI  
 **Data:** Simulated SaaS business financials (2025)  
 **Project type:** Self-directed FP&A learning project
